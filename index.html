@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clean Dental Clinic | ティファニーデンタルクリニック</title>
+    <meta name="description" content="白とティファニーブルーを基調とした清潔感あふれる歯科医院です。">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Outfit:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Outfit', 'Noto Sans JP', sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">Tiffany Dental</div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#services" class="nav-link">診療案内</a></li>
+                    <li><a href="#about" class="nav-link">当院について</a></li>
+                    <li><a href="#info" class="nav-link">医院情報</a></li>
+                    <li><a href="#access" class="nav-link">アクセス</a></li>
+                    <li><a href="#contact" class="btn-contact">お問い合わせ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <img src="hero_image.jpg" alt="Clean Dental Clinic" class="hero-bg" id="hero-img">
+        <div class="hero-content">
+            <h1 class="hero-title">あなたの笑顔を、<br>もっと輝かせるために。</h1>
+            <p class="hero-subtitle">清潔で心地よい空間で、最新の歯科治療をご提供します。</p>
+            <div style="display: flex; gap: 1rem; justify-content: center;">
+                <a href="#contact" class="btn-contact" style="padding: 1rem 2rem; font-size: 1.1rem;">WEB予約はこちら</a>
+                <a href="#services" class="btn-outline" style="padding: 1rem 2rem; font-size: 1.1rem;">診療案内</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services (Product Introduction) -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">診療案内</h2>
+            <div class="service-grid">
+                <div class="service-card">
+                    <div class="service-icon">🦷</div>
+                    <h3 class="service-title">一般歯科</h3>
+                    <p>虫歯や歯周病の治療など、一般的な歯科診療を行います。痛みの少ない治療を心がけています。</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">✨</div>
+                    <h3 class="service-title">審美歯科</h3>
+                    <p>ホワイトニングやセラミック治療など、美しく健康な歯を実現するための治療です。</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3 class="service-title">予防歯科</h3>
+                    <p>定期検診やクリーニングを通じて、お口の健康を長く保つためのサポートをします。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us (Company/Clinic Introduction) -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">当院について</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <!-- Placeholder for clinic interior image -->
+                    <img src="clinic_interior.jpg" alt="Clinic Interior" id="about-img">
+                </div>
+                <div class="about-text">
+                    <h3>患者様に寄り添う、<br>丁寧なカウンセリング</h3>
+                    <p>当院では、治療前のカウンセリングを大切にしています。患者様のお悩みやご希望をしっかりとお伺いし、最適な治療プランをご提案いたします。</p>
+                    <p style="margin-top: 1rem;">白とティファニーブルーを基調としたリラックスできる空間で、安心して治療を受けていただけます。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Information (Company Overview, Store Info, Recruitment) -->
+    <section id="info">
+        <div class="container">
+            <div class="info-grid">
+                <!-- Store Info / Company Overview -->
+                <div class="info-box">
+                    <h3>医院概要</h3>
+                    <dl style="display: grid; grid-template-columns: 100px 1fr; gap: 1rem;">
+                        <dt>医院名</dt>
+                        <dd>ティファニーデンタルクリニック</dd>
+                        <dt>院長</dt>
+                        <dd>山田 太郎</dd>
+                        <dt>所在地</dt>
+                        <dd>〒100-0001 東京都千代田区千代田1-1</dd>
+                        <dt>電話番号</dt>
+                        <dd>03-1234-5678</dd>
+                        <dt>診療時間</dt>
+                        <dd>
+                            平日: 10:00 - 19:00<br>
+                            土曜: 10:00 - 17:00<br>
+                            休診: 日曜・祝日
+                        </dd>
+                    </dl>
+                </div>
+
+                <!-- Recruitment -->
+                <div class="info-box">
+                    <h3>採用情報</h3>
+                    <p>現在、一緒に働いてくれる歯科衛生士・歯科助手を募集しています。</p>
+                    <p style="margin-top: 1rem;">明るく元気な方、患者様とのコミュニケーションを大切にできる方をお待ちしています。</p>
+                    <a href="#" class="btn-outline" style="margin-top: 1.5rem;">詳しく見る &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Access -->
+    <section id="access" class="access">
+        <div class="container">
+            <h2 class="section-title">アクセス</h2>
+            <p>千代田駅 徒歩1分 / 駐車場完備</p>
+            <div class="map-container">
+                <!-- Google Maps Embed Placeholder -->
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.8280303808788!2d139.7645498767756!3d35.68123617258712!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188bfbd89f7007%3A0x277c49ba34ed38!2z5p2x5Lqs6aeF!5e0!3m2!1sja!2sjp!4v1716336000000!5m2!1sja!2sjp"
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">お問い合わせ</h2>
+            <p>ご予約・ご相談はお気軽にお問い合わせください。</p>
+            <a href="#" class="contact-btn-large">03-1234-5678</a>
+            <p style="margin-top: 1rem; font-size: 0.9rem;">受付時間: 10:00 - 19:00 (休診日を除く)</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="#">ホーム</a>
+                <a href="#services">診療案内</a>
+                <a href="#about">当院について</a>
+                <a href="#info">採用情報</a>
+                <a href="#contact">お問い合わせ</a>
+            </div>
+            <p class="copyright">&copy; 2024 Dental Clinic. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
