@@ -146,6 +146,7 @@ header {
     background-color: var(--light-gray);
     overflow: hidden;
     margin-top: 60px;
+    padding: 0;
     /* Header height */
 }
 
